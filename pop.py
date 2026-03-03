@@ -1,1 +1,2 @@
-print()
+print("hgfhg")
+g=int(input())
